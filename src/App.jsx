@@ -49,7 +49,7 @@ function App() {
     setLoading(true);
     setError("");
     try {
-      const response = await axios.post("https://email-assistant-backend-g0py.onrender.com", {
+      const response = await axios.post("https://email-assistant-backend-g0py.onrender.com/api/email/generate", {
         emailContent,
         tone,
       });
